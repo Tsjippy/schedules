@@ -67,7 +67,7 @@ function createDefaultPages($returnKey=''){
     $settings    = SETTINGS;
 
     // Create frontend posting page
-    if(!isset($settings['schedules-page'])){
+    if(!isset($settings['schedules-page']) || !get_post($settings['schedules-page'])){
         $settings['schedules-page']    = TSJIPPY\ADMIN\createDefaultPage('Schedules', '<!-- wp:tsjippy-schedules/show /-->');
     }
 
