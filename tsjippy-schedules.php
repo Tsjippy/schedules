@@ -7,7 +7,7 @@ use TSJIPPY;
 /**
  * Plugin Name:          Tsjippy Schedules
  * Description:          This plugin adds the possibility to create a schedule for one or more users.
- * Version:              1.6.4
+ * Version:              1.6.5
  * Author:               Ewald Harmsen
  * AuthorURI:            harmsenopmissie.nl
  * Requires at least:    7.0
